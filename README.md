@@ -2,7 +2,7 @@
 
 **Claude Community Berlin**
 
-Every attendee can claim **$50 in Claude API credits**. Claiming takes two minutes. The credits then arrive **within 1–2 business days**, so claim tonight and build with them next week.
+Every attendee can claim **$50 in Claude API credits**. Claiming takes two minutes. The credits usually arrive **within minutes** (by email), at most 1–2 business days.
 
 **Claim page:** scan the QR code on the slides (ask a host if you missed it). **Open until 11 December 2026.**
 
@@ -41,9 +41,9 @@ Click **Submit application**. Once. You'll see **Application submitted**, and yo
 
 ![Application submitted](img/06-application-submitted.png)
 
-## 3. Wait 1–2 business days, then check your balance
+## 3. Check your email, then your balance
 
-The credits are reviewed and added within 1–2 business days. Then go to **Settings → Billing**: under **Promotional credits** you should see **$50.00**. They expire **6 months** after they're granted.
+You'll get an email, **Your Claude API Credits**, usually within minutes (at most 1–2 business days). It may say the credits come in tranches: the rest unlocks as you spend. Then go to **Settings → Billing**: under **Promotional credits** you should see a new line, **$50.00 of $50.00**, granted today. They expire **6 months** after they're granted.
 
 ![The Billing page showing a $50 promotional credit](img/05-credit-balance.png)
 
@@ -139,7 +139,7 @@ unset ANTHROPIC_API_KEY
 
 | What you see | Why | Fix |
 |---|---|---|
-| Balance still $0 on the day | Credits take 1–2 business days | Check again after two business days |
+| No email or credits yet | It can take up to 1–2 business days | Check again later; don't submit again |
 | Still $0 after two business days | You may be looking at a different organization | Check the organization switcher, bottom left in the Console |
 | The form shows the wrong email or organization | You're signed in with another account, or another org is selected | Log out or switch the organization in the Console, then reopen the claim page |
 | `/status` still shows your Claude Pro or Max login | The key isn't reaching Claude Code | Easy way: check the key is saved in `.env` right after the `=`, then restart Claude Code in that folder. Manual way: run `echo $ANTHROPIC_API_KEY`; if it's empty, set it again and restart Claude Code |
