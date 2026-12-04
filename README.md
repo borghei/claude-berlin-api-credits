@@ -2,49 +2,52 @@
 
 **Claude Community Berlin**
 
-Every confirmed attendee gets **$50 in Anthropic API credits** to build with during the workshop. It takes about five minutes. **Do steps 1 and 2 before you arrive**, so nobody gets stuck on the Wi-Fi when we start.
+Every attendee can claim **$50 in Claude API credits**. Claiming takes two minutes. The credits then arrive **within 1–2 business days**, so claim tonight and build with them next week.
+
+**Claim page:** scan the QR code on the slides (ask a host if you missed it). **Open until 11 December 2026.**
 
 ---
 
-## ⚠️ Use the same email everywhere
+## ⚠️ Three things to know first
 
-Sign in to the Claude Console with **the same email address you used to register on Luma**.
-
-Credits are matched to the email on your Luma registration. If you register with one email and sign in with another, the credits won't find you.
+- **API only.** The credits work with the Claude API (Console, Workbench, Claude Code with an API key, your own code). They do **not** add anything to a claude.ai Pro or Max subscription.
+- **One person, one claim.** Claim once, from one account. There are automatic fraud checks: if you apply from several accounts or profiles, you get blocked. Nobody can fix a wrong claim afterwards, so check the organization before you submit.
+- **The credits go to an organization**, not to you as a person: the one shown on the form.
 
 ---
 
 ## 1. Sign in to the Claude Console
 
-Go to **[platform.claude.com](https://platform.claude.com)** (console.anthropic.com takes you to the same place) and sign in, or create an account, **with your Luma email**.
+Go to **[platform.claude.com](https://platform.claude.com)** (console.anthropic.com takes you to the same place) and sign in, or create an account.
 
 > The Console is not the same as the claude.ai chat app. It's where API credits and API keys live. You can use the same email for both.
 
-## 2. Check your Organization (this is the step that matters)
+New accounts get an organization automatically. If you belong to more than one organization (for example a work one), switch to the one you want the credits in **before** you open the claim page: the switcher is bottom left in the Console. You can see your organization under **Settings → Organization**.
 
-Credits are added to an **Organization**, not to you as a person.
+![The Organization page in Settings](img/01-organization-id.png)
 
-Open **Settings → Organization**. When you create a Console account you get an organization automatically. Your **Organization ID** is at the bottom of the page, with a copy button next to it.
+## 2. Fill in the claim form
 
-![The Organization page in Settings, with the Organization ID at the bottom](img/01-organization-id.png)
+Open the claim page (QR code on the slides) while you're signed in.
 
-> ❗ If you redeem the credits without an organization selected, the code silently won't apply. The error won't tell you why.
+![The claim form: organization, name and products](img/00-claim-form.png)
 
-## 3. Redeem your credits
+- **Applying as**: check it's your email. If not, click *Log out* and sign in with the right account.
+- **Organization**: filled in for you from your Console login. Check it's the right one.
+- **First and last name**: filled in, change them if needed.
+- **Which Anthropic products do you currently use?** Tick what's true for you.
 
-You'll get your redemption link from us around the workshop. The link only opens **on the day of the event**.
+Click **Submit application**. Once.
 
-Open the link and redeem it **into your Organization** from step 2.
+## 3. Wait 1–2 business days, then check your balance
 
-## 4. Check your balance
-
-Go to **Settings → Billing**. Under **Promotional credits** you should see **$50.00 of $50.00**.
+The credits are reviewed and added within 1–2 business days. Then go to **Settings → Billing**: under **Promotional credits** you should see **$50.00**. They expire **6 months** after they're granted.
 
 ![The Billing page showing a $50 promotional credit](img/05-credit-balance.png)
 
-If you don't see it, jump to [Troubleshooting](#troubleshooting).
+If nothing arrives after two business days, see [Troubleshooting](#troubleshooting).
 
-## 5. Create an API key (only if you want to use the credits outside the Console)
+## 4. Create an API key (only if you want to use the credits outside the Console)
 
 You don't need a key to try things in the Console's Workbench. You do need one for Claude Code or your own code.
 
@@ -69,7 +72,7 @@ Click **Create key** and copy the key straight away. **It's only shown once.**
 
 ---
 
-## 6. Use the credits
+## 5. Use the credits
 
 ### No code: the Workbench
 
@@ -114,7 +117,7 @@ This only applies to that folder. Everywhere else, Claude Code keeps using your 
 By default Claude Code uses your Claude Pro or Max subscription, and the credits just sit there. To spend the credits instead, set the key in the terminal where you run Claude Code:
 
 ```bash
-export ANTHROPIC_API_KEY=sk-ant-...   # the key from step 5
+export ANTHROPIC_API_KEY=sk-ant-...   # the key from step 4
 claude
 ```
 
@@ -134,10 +137,9 @@ unset ANTHROPIC_API_KEY
 
 | What you see | Why | Fix |
 |---|---|---|
-| No credits arrived, or the code is rejected | You signed in with a different email than your Luma registration | Sign in with the email you used on Luma |
-| "Code not valid", or nothing happens when you redeem | Redeemed without an organization selected | Select your organization (step 2) and try again |
-| Redeemed fine, but the balance is still $0 | Redeemed into a different organization than the one you're looking at | Check the organization switcher, bottom left in the Console |
-| The link doesn't open yet | Redemption links open on the day of the event | Try again on 4 December |
+| Balance still $0 on the day | Credits take 1–2 business days | Check again after two business days |
+| Still $0 after two business days | You may be looking at a different organization | Check the organization switcher, bottom left in the Console |
+| The form shows the wrong email or organization | You're signed in with another account, or another org is selected | Log out or switch the organization in the Console, then reopen the claim page |
 | `/status` still shows your Claude Pro or Max login | The key isn't reaching Claude Code | Easy way: check the key is saved in `.env` right after the `=`, then restart Claude Code in that folder. Manual way: run `echo $ANTHROPIC_API_KEY`; if it's empty, set it again and restart Claude Code |
 
 ---
@@ -145,7 +147,7 @@ unset ANTHROPIC_API_KEY
 ## Two rules
 
 - **Never share your API key.** Not in a chat group, a screenshot, a gist or a repo. If it leaks, delete the key in the Console right away and create a new one.
-- **The credits are yours to keep.** Whatever you don't spend at the workshop stays in your organization until it expires. Go build something.
+- **The credits are yours to keep.** Whatever you don't spend stays in your organization for 6 months. Go build something.
 
 ---
 
