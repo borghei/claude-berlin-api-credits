@@ -37,7 +37,9 @@ Open the claim page (QR code on the slides) while you're signed in.
 - **First and last name**: filled in, change them if needed.
 - **Which Anthropic products do you currently use?** Tick what's true for you.
 
-Click **Submit application**. Once.
+Click **Submit application**. Once. You'll see **Application submitted**, and you'll get an email when the credits are granted.
+
+![Application submitted](img/06-application-submitted.png)
 
 ## 3. Wait 1–2 business days, then check your balance
 
